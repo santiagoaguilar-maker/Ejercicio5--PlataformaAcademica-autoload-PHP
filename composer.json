@@ -1,0 +1,15 @@
+{
+    "name": "sap31/ejercicio5-plataforma-academica-autoload-php",
+    "autoload": {
+        "psr-4": {
+            "Sap31\\Ejercicio5PlataformaAcademicaAutoloadPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Santiago",
+            "email": "santiagopaloaguilar@gmail.com"
+        }
+    ],
+    "require": {}
+}
